@@ -18,3 +18,5 @@ TEST_DIR = PROJECT_ROOT / "tests"
 SRC_DIR = PROJECT_ROOT / "src"
 
 SCRIPTS_DIR = SRC_DIR / "scripts"
+
+SQL_DIR = PROJECT_ROOT / "sql"
